@@ -1,0 +1,22 @@
+# Scratch notes (ephemeral)
+docs/sessions/scratch/
+
+# Node modules
+node_modules/
+
+# Build output
+dist/
+*.js
+*.d.ts
+!setup.mjs
+!init-agent.mjs
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo

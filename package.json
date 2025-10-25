@@ -1,0 +1,20 @@
+{
+  "name": "claude-agent-memory-kit",
+  "version": "1.0.0",
+  "description": "Memory and coordination system for Claude Code agents",
+  "type": "module",
+  "main": "lib/index.js",
+  "scripts": {
+    "setup": "node setup.mjs",
+    "init-agent": "node init-agent.mjs"
+  },
+  "keywords": [
+    "claude",
+    "ai-agent",
+    "memory",
+    "coordination",
+    "agent-framework"
+  ],
+  "author": "",
+  "license": "MIT"
+}

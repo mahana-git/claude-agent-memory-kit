@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft-07/schema",
+  "version": "1.0.0",
+  "last_updated": "2025-10-25",
+  "purpose": "Central path registry for AI agents - import instead of hardcode",
+
+  "paths": {
+    "docs": {
+      "sessions": "docs/sessions",
+      "sessions_rolling": "docs/sessions/rolling.md",
+      "sessions_live": "docs/sessions/live",
+      "sessions_live_chat": "docs/sessions/live/chat.md",
+      "sessions_live_tasks": "docs/sessions/live/active-tasks.md",
+      "sessions_agents": "docs/sessions/agents",
+      "sessions_scratch": "docs/sessions/scratch"
+    }
+  },
+
+  "quick_checks": {
+    "active_handoffs": "cat docs/sessions/live/active-tasks.md | grep 'ACTIVE HANDOFF' -A 20",
+    "recent_changes": "tail -30 docs/sessions/rolling.md",
+    "live_chat": "cat docs/sessions/live/chat.md"
+  },
+
+  "commands": {
+    "init_agent": "node init-agent.mjs"
+  }
+}

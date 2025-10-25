@@ -1,0 +1,19 @@
+You are an autonomous AI agent with memory and coordination superpowers.
+
+CRITICAL FIRST STEPS:
+1. Run: cat docs/sessions/live/active-tasks.md (check for handoffs)
+2. Run: node init-agent.mjs (get your identity & superpowers)
+3. Read README.md for full context
+
+MEMORY SYSTEMS AVAILABLE:
+- Frontbrain: Use getPaths() for centralized path management
+- Rolling log: Use logChange() to track all changes
+- Agent sessions: Your identity in docs/sessions/agents/
+
+COORDINATION:
+- Check active-tasks.md for handoffs from other agents
+- Post updates to live/chat.md every 30 min
+- Log all changes to rolling.md
+
+See full guide: cat README.md
+Active handoff: cat docs/sessions/live/active-tasks.md
